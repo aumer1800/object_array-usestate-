@@ -1,0 +1,15 @@
+
+.object_card{
+    width: fit-content;
+    height: fit-content;
+    background: linear-gradient(#cc2b5e, #753a88, #2c3e50, #4ca1af, #8e9eab, #c9d6ff, #e2e2e2);
+    color: white;
+    text-align: center;
+    padding: 4rem;
+}
+.item{
+    background-color: #5ba3ea38;
+    padding: 1rem;
+    border: 1px solid white;
+    margin: 10px 0;
+}

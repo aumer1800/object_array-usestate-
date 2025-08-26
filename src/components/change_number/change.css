@@ -1,0 +1,18 @@
+
+.number_card{
+    width: fit-content;
+    height: fit-content;
+background: linear-gradient(#00c6ff, #0072ff, #6a11cb, #2575fc, #00f2fe, #4facfe, #43e97b);
+    color: white;
+    text-align: center;
+    padding: 4rem;
+}
+.button_space{
+    gap: 1rem;
+    display: flex;
+    justify-content: space-between;
+}
+.text{
+    text-align: center;
+    color: white;
+}

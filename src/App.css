@@ -1,0 +1,12 @@
+.main{
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  row-gap: 20px;
+}
+.main-text{
+  width: 70%;
+  margin: 0 auto;
+  text-align: center;
+  color: rgb(27, 91, 252);
+}
