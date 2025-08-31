@@ -1,6 +1,6 @@
 import { useState } from "react"
 
-import './object.css'
+// import './object.css'
 export default function Object_change() {
 
 
